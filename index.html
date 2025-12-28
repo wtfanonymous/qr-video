@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Access Video</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 80px;
+      background-color: #f7f7f7;
+    }
+
+    input {
+      padding: 10px;
+      width: 220px;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    #videoBox {
+      display: none;
+      margin-top: 30px;
+    }
+
+    #message {
+      font-size: 18px;
+      color: #333;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    video {
+      width: 90%;
+      max-width: 420px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    #msg {
+      color: red;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Enter BHO__U(in all caps without leaving space in last</h2>
+
+  <input type="text" id="word" placeholder="Enter word">
+  <br>
+
+  <button onclick="check()">Submit</button>
+
+  <p id="msg"></p>
+
+  <div id="videoBox">
+
+    <div id="message">
+      I MISS U VERYYY MUCH MAHH BHONDU UNBLOCK ME I'LL CALL U SOON
+    </div>
+
+    <video controls>
+      <source src="video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+  </div>
+
+  <script>
+    function check() {
+      var w = document.getElementById("word").value;
+
+      if (w === "BHONDU") {
+        document.getElementById("videoBox").style.display = "block";
+        document.getElementById("msg").innerText = "";
+      } else {
+        document.getElementById("msg").innerText = "Wrong word!";
+        document.getElementById("videoBox").style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
